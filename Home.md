@@ -6,13 +6,23 @@ Despite the existence of many software tools it is still common practice to sele
 VisualOligoDeg facilitate the visualization and selection of appropriate oligonucleotides hybridizing to all the sequences in a multi-alignment, or at least to most of the sequences of a given group.  
 
 ## Quick tour
-### Sheet _ReadMe_
-### Sheet _Import_
-Assists the import of alignments in FASTA format, with the possibility of selecting a limited region. This sheet can also be used to edit the descriptions of the sequences, to change names, to add up to four levels of classification (e.g. group, species, genotype, subtype, etc.), and to re-export the sequences. The lower-right quarter of this sheet shows the alignment with nucleotide-specific background colors to facilitate visualization of variations, while the upper row shows an automatically generated consensus sequence constructed using adjustable parameters. 
 
-Other rows of the upper-right quarter show various views of nucleotide variability at each alignment position, and hybridization properties of the oligonucleotides beginning at the given position. For example, the workbook determines the minimum and maximum numbers of mismatches between the consensus and all selected target sequences in percent and absolute quantity per position. These calculations are also performed along a running “primer”. The free energy (∆G), enthalpy (∆H), entropy (∆S), a simulated signal intensity (I) and the melting temperature (Tm) using two different methods, including the nearest-neighbor (NN) thermodynamic model (for which different parameter sets can be given) are also shown. Finally, it automates the export of the selected oligonucleotide into the result sheet _Oligo_.  
+### Sheet _ReadMe_
+
+### Sheet _Import_
+Assists the import of alignments in FASTA format, with the possibility of selecting a limited region. This sheet can also be used to edit the descriptions of the sequences, to change names, to add up to four levels of classification (e.g. group, species, genotype, subtype, etc.), and to re-export the sequences. 
+
+### Sheet _Align_
+The lower-right quarter of this sheet shows the alignment with nucleotide-specific background colors to facilitate visualization of variations, while the upper row shows an automatically generated consensus sequence constructed using adjustable parameters. 
+
+Other rows of the upper-right quarter show various views of nucleotide variability at each alignment position, and hybridization properties of the oligonucleotides beginning at the given position. For example, the workbook determines the minimum and maximum numbers of mismatches between the consensus and all selected target sequences in percent and absolute quantity per position. These calculations are also performed along a running “primer”. The free energy (∆G), enthalpy (∆H), entropy (∆S), a simulated signal intensity (I) and the melting temperature (Tm) using two different methods, including the nearest-neighbor (NN) thermodynamic model (for which different parameter sets can be given) are also shown. 
+
+Filters can be applied to restrict the region and the group of sequences to be analyzed. Oligonucleotides can be defined, edited, analyzed and finally, it automates the export of the selected oligonucleotide into the result sheet _Oligo_.  The value of some parameters that influence the calculations can be also modified here. 
+
 ### Sheet _Oligo_
+
 ### Sheet _NNparam_
 it make possible to select or modify the set of nearest-neighbor (NN) thermodynamic parameters for DNA hybridization modeling. 
+
 ### Sheet _I2G_
 Set the function to model Intensity I from ∆G
