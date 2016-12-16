@@ -9,7 +9,7 @@ VisualOligoDeg facilitate the visualization and selection of appropriate oligonu
 
 ### Sheet _ReadMe_
 
-### Sheet _Import_
+###  [Sheet _Import_](https://github.com/qPCR4vir/VisualOliDeg/wiki/sheet-Import)
 Assists the import of alignments in FASTA format, with the possibility of selecting a limited region. This sheet can also be used to edit the descriptions of the sequences, to change names, to add up to four levels of classification (e.g. group, species, genotype, subtype, etc.), and to re-export the sequences. 
 
 ### Sheet _Align_
