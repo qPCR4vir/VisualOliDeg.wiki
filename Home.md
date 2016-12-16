@@ -10,7 +10,7 @@ _VisualOligoDeg_ facilitate the visualization and selection of appropriate oligo
 Open **VisualOligoDeg.xlsm** in _Excel_, grant permision to execute macros and save with the name of your project e.g. 
 VisualOliDeg-WNV.xlsm  
 
-In general, Red, double yellow unterlined cells are mean to be freely edited.  
+In general, only red, double yellow unterlined cells are mean to be freely edited.  
 
 ### Sheet _ReadMe_
 General information. Include historial of releases.
